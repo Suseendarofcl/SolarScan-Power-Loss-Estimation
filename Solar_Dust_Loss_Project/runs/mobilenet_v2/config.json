@@ -1,0 +1,19 @@
+{
+  "data_dir": "data\\solar\\PanelImages",
+  "arch": "mobilenet_v3",
+  "no_irradiance": false,
+  "no_pretrained": false,
+  "epochs": 10,
+  "batch_size": 32,
+  "img_size": 224,
+  "lr": 0.0001,
+  "weight_decay": 0.001,
+  "patience": 3,
+  "max_samples": null,
+  "quick": false,
+  "num_workers": 2,
+  "device": "DirectML: AMD Radeon RX 9060 XT\u0000",
+  "out_dir": "runs",
+  "run_name": "mobilenet_v2",
+  "seed": 42
+}

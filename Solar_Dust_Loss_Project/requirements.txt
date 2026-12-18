@@ -1,0 +1,8 @@
+# Install PyTorch FIRST using the command for your machine (see README, step 2),
+# then: pip install -r requirements.txt
+numpy
+pandas
+pillow
+matplotlib
+tqdm
+streamlit
